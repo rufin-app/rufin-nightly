@@ -1,0 +1,62 @@
+{
+  "nodes": {
+    "crane": {
+      "locked": {
+        "lastModified": 1789760033,
+        "narHash": "sha256-jtT4yxZpR8seYnlCMMWSSPlFN92zO6ICuZ8pJrmi86k=",
+        "owner": "ipetkov",
+        "repo": "crane",
+        "rev": "73b980519cefc727a5f6cc8e5c0947a2f9be6edd",
+        "type": "github"
+      },
+      "original": {
+        "owner": "ipetkov",
+        "repo": "crane",
+        "type": "github"
+      }
+    },
+    "nixpkgs": {
+      "locked": {
+        "lastModified": 1789785513,
+        "narHash": "sha256-B44WL6h0XoLjJ41bUPJk0X5SDinLCII//6EcBLXKiJ0=",
+        "owner": "NixOS",
+        "repo": "nixpkgs",
+        "rev": "20b1ddd1aa5ace70c9468305030aa4f9ef79671b",
+        "type": "github"
+      },
+      "original": {
+        "owner": "NixOS",
+        "ref": "nixos-unstable",
+        "repo": "nixpkgs",
+        "type": "github"
+      }
+    },
+    "root": {
+      "inputs": {
+        "rufin": "rufin"
+      }
+    },
+    "rufin": {
+      "inputs": {
+        "crane": "crane",
+        "nixpkgs": "nixpkgs"
+      },
+      "locked": {
+        "lastModified": 1796773172,
+        "narHash": "sha256-64JE3i2/N3DCdaXpvgPbIrNMDwSE9y8IwXr8H+3kPVY=",
+        "owner": "rufin-app",
+        "repo": "rufin",
+        "rev": "43aac22611ee9e6d1c32441a915a81627e74cf39",
+        "type": "github"
+      },
+      "original": {
+        "owner": "rufin-app",
+        "repo": "rufin",
+        "rev": "43aac22611ee9e6d1c32441a915a81627e74cf39",
+        "type": "github"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}
