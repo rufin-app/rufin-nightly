@@ -42,17 +42,17 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796955593,
-        "narHash": "sha256-X3de170a4EgUN2jcu51bN2tWpeTxnpQpN9zPQtSR/eQ=",
+        "lastModified": 1797033300,
+        "narHash": "sha256-7PTWoZdrsMElbOXwOSmYWgzx+ZJIoveISQt5XeWlZWs=",
         "owner": "rufin-app",
         "repo": "rufin",
-        "rev": "5c539043dc68af2faeaf9efedc27952088eed764",
+        "rev": "6075f881178e53f570209ef4373c16808fe792a4",
         "type": "github"
       },
       "original": {
         "owner": "rufin-app",
         "repo": "rufin",
-        "rev": "5c539043dc68af2faeaf9efedc27952088eed764",
+        "rev": "6075f881178e53f570209ef4373c16808fe792a4",
         "type": "github"
       }
     }
