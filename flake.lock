@@ -17,11 +17,11 @@
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1789785513,
-        "narHash": "sha256-B44WL6h0XoLjJ41bUPJk0X5SDinLCII//6EcBLXKiJ0=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "20b1ddd1aa5ace70c9468305030aa4f9ef79671b",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -42,17 +42,17 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1797120197,
-        "narHash": "sha256-YXWQaOuMv+jstuyCRnSQYMbAThozoeZpoEuFirImWeA=",
+        "lastModified": 1797172939,
+        "narHash": "sha256-PEVyIhOQ1dC9QKj1i/4rZkqkcpB/kgT6aeN4RAAcOcI=",
         "owner": "rufin-app",
         "repo": "rufin",
-        "rev": "7f1f9f65a9077d7ad3767b03fa1197277cd3c991",
+        "rev": "1bd75cc5d328bff27a3c3438ee7eef54305675fe",
         "type": "github"
       },
       "original": {
         "owner": "rufin-app",
         "repo": "rufin",
-        "rev": "7f1f9f65a9077d7ad3767b03fa1197277cd3c991",
+        "rev": "1bd75cc5d328bff27a3c3438ee7eef54305675fe",
         "type": "github"
       }
     }
