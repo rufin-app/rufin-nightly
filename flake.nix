@@ -8,7 +8,7 @@
     ];
   };
 
-  inputs.rufin.url = "github:rufin-app/rufin/59d0cce5576104a21b27fba197b58374d973fb9e";
+  inputs.rufin.url = "github:rufin-app/rufin/9d583c3545cbce379024e83176f7127f397ceb3a";
 
   outputs =
     { rufin, ... }:
